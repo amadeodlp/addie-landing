@@ -21,8 +21,12 @@ const QA_ITEMS: QAItem[] = [
       'Build signal chains from scratch: parallel compression, sidechain, vocal bus, master chain',
       'Set up routing: buses, return tracks, sends',
       'Write MIDI clips — drum patterns, melodies, straight into your session — and read back what a clip actually contains',
+      'Detect the key and chords of your clips, so new parts fit what is already there',
+      'Edit clips: quantize, grooves, note probability and velocity variation, loops, crops, warp modes',
+      'Find samples on your drive and load them into Simpler or Drum Rack pads; set choke groups and store Rack variations',
+      'Measure real output levels while your song plays, so gain-staging advice comes from numbers, not guesses',
       'Automate parameters over time — sweeps, fades, send throws — written as clip envelopes',
-      'Lay out your Arrangement: place clips (with their automation) at bar positions and mark sections with locators',
+      'Lay out your Arrangement: turn your Session scenes into a full song structure, place clips (with their automation) at bar positions and mark sections with locators',
       'Remember what works: save notes and standing rules for the project or for every session',
       'Explain what your devices are doing in plain language',
     ],
@@ -55,7 +59,7 @@ const QA_ITEMS: QAItem[] = [
   },
   {
     q: 'Does my session data leave my machine?',
-    a: 'Your session context is sent to whichever LLM provider you configure — that\'s how it works. Addie itself is local and has no server.',
+    a: 'Your session context is sent to whichever LLM provider you configure — that\'s how it works. Addie itself is local and has no server. Your API key is stored encrypted by your operating system\'s keychain, and the connection between Addie and Ableton only accepts requests from Addie.',
   },
 ]
 
