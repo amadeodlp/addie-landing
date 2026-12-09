@@ -27,6 +27,12 @@ export const FEATURES = [
     tag: 'MIDI generation',
   },
   {
+    id: 'arrangement',
+    title: 'From loops to a track',
+    description: 'Addie builds section variants with their own filter sweeps, fades and send throws, then places them in the Arrangement and marks the sections. "Breakdown at bar 33, drop at 49."',
+    tag: 'Arrangement',
+  },
+  {
     id: 'mix-analysis',
     title: 'Mix diagnosis',
     description: 'Addie reads your entire session — EQ curves, compression ratios, routing, sends — and tells you what\'s masking what, what\'s missing, what\'s clipping.',
