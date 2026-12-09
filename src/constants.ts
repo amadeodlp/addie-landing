@@ -17,7 +17,7 @@ export const FEATURES = [
   {
     id: 'device-params',
     title: 'Deep device access',
-    description: 'Full control over all native Ableton devices — EQ Eight, compressors, reverbs, delays, limiters, Wavetable, Drift, and more.',
+    description: 'Full control over all native Ableton devices â€” EQ Eight, compressors, reverbs, delays, limiters, Wavetable, Drift, and more.',
     tag: 'Deep integration',
   },
   {
@@ -35,7 +35,7 @@ export const FEATURES = [
   {
     id: 'mix-analysis',
     title: 'Mix diagnosis',
-    description: 'Addie reads your entire session — EQ curves, compression ratios, routing, sends — and tells you what\'s masking what, what\'s missing, what\'s clipping.',
+    description: 'Addie reads your entire session â€” EQ curves, compression ratios, routing, sends â€” and tells you what\'s masking what, what\'s missing, what\'s clipping.',
     tag: 'Session analysis',
   },
   {
@@ -47,7 +47,7 @@ export const FEATURES = [
   {
     id: 'local-first',
     title: 'Your LLM, your rules',
-    description: 'You bring your own API key. Tested with Claude Haiku, GPT-4o mini, and DeepSeek — anything in that tier or above works well. Addie never sees your data.',
+    description: 'You bring your own API key. Tested with Claude Haiku, GPT-4o mini, and DeepSeek â€” anything in that tier or above works well. Addie never sees your data.',
     tag: 'BYOK',
   },
 ]
@@ -61,34 +61,16 @@ export const HOW_IT_WORKS = [
   {
     step: '02',
     title: 'Paste your API key',
-    description: 'Grab an API key from OpenAI, Anthropic, DeepSeek, Gemini, or any compatible provider. Claude Haiku, GPT-4o mini, and DeepSeek are a good starting point — go bigger for more complex sessions. Addie never stores your key.',
+    description: 'Grab an API key from OpenAI, Anthropic, DeepSeek, Gemini, or any compatible provider. Claude Haiku, GPT-4o mini, and DeepSeek are a good starting point â€” go bigger for more complex sessions. Addie never stores your key.',
   },
   {
     step: '03',
     title: 'Open your session',
-    description: 'Addie reads your full session — tracks, devices, parameters, clip layout — and holds it all in context before you type a word.',
+    description: 'Addie reads your full session â€” tracks, devices, parameters, clip layout â€” and holds it all in context before you type a word.',
   },
   {
     step: '04',
     title: 'Talk to it',
     description: 'Type what you hear. "The bass is fighting the kick." "Add a limiter to the master." "Write a 4-bar drum loop with swing." Addie shows you what it\'s going to do, you confirm, it executes.',
-  },
-]
-
-export const TESTIMONIALS = [
-  {
-    quote: "I've been making music for 15 years. This doesn't replace what I do — it removes the stupid friction that slows me down.",
-    author: 'Electronic producer',
-    detail: 'Berlin',
-  },
-  {
-    quote: "Asked it to fix the low-end clash between kick and bass. It found the frequency overlap and fixed it. I'd been trying to sort that by ear for an hour.",
-    author: 'Self-producing musician',
-    detail: 'Los Angeles',
-  },
-  {
-    quote: "I make music. I don't want to learn mixing. Addie handles the stuff I'd otherwise spend hours googling.",
-    author: 'Singer-songwriter',
-    detail: 'Buenos Aires',
   },
 ]
